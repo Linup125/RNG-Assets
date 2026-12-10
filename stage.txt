@@ -154,5 +154,9 @@
   "세상": {
     "maps": ["맵43"],
     "bgm": ["Chapter 5 Boss (Beatspell)","Final Chapter Showdown (Beatspell)","Final Chapter Finale (Beatspell)"]
+  },
+  "NRF": {
+    "maps": ["맵44"],["맵45"],["맵46"]
+    "bgm": ["Arknights OST - Path of Life アークナイツ_明日方舟 生路 BGM - RiverV","Archangel (1) [zkBXVPjRRTc]","Hanging On V2 INSTRUMENTAL - FNF The World Below OST"]
   }
 }
