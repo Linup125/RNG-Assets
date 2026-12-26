@@ -61,7 +61,7 @@
   },
   "빛의 성전": {
     "maps": ["맵13"],
-    "bgm": ["DNF - House of Mu","DNF - Woomu's Shell","DNF - The Depths of Dusky Island","MP - World Horizon - Phase 3"]
+    "bgm": ["DNF - Woomu's Shell","DNF - The Depths of Dusky Island","MP - World Horizon - Phase 3"]
   },
   "오버랜드": {
     "maps": ["맵12"],
