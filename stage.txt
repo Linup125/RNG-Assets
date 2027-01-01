@@ -159,7 +159,7 @@
     "maps": ["맵44","맵45","맵46"],
     "bgm": ["Arknights OST - Path of Life アークナイツ_明日方舟 生路 BGM - RiverV","Archangel (1) [zkBXVPjRRTc]","Hanging On V2 INSTRUMENTAL - FNF The World Below OST"]
   },
-  "버터브레이 고속도로": {
+  "고속도로": {
     "maps": ["맵47","맵48"],
     "bgm": ["AVA_VI_-_Music_from_The_Hacker","AVA_VI_-_Music_from_Wanted"]
   }
