@@ -161,6 +161,6 @@
   },
   "고속도로": {
     "maps": ["맵47","맵48"],
-    "bgm": ["AVA_VI_-_Music_from_The_Hacker","AVA_VI_-_Music_from_Wanted"]
+    "bgm": ["AVA VI - Music from 'The Hacker'","AVA VI - Music from 'Wanted'"]
   }
 }
